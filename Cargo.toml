@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/chip8-ref"]
+resolver = "2"
