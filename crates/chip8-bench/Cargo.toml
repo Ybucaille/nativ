@@ -1,0 +1,8 @@
+[package]
+name = "chip8-bench"
+version = "0.1.0"
+edition = "2021"
+description = "Banc qui joue des cas de test CHIP-8 (format texte) contre un interpréteur ; sert au validateur"
+
+[dependencies]
+chip8-ref = { path = "../chip8-ref" }

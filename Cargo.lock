@@ -3,5 +3,12 @@
 version = 4
 
 [[package]]
+name = "chip8-bench"
+version = "0.1.0"
+dependencies = [
+ "chip8-ref",
+]
+
+[[package]]
 name = "chip8-ref"
 version = "0.1.0"
